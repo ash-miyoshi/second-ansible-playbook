@@ -1,0 +1,6 @@
+---
+- name: Installing Docker on EC2 instances
+  hosts: all
+  become: true
+  roles:
+    - bsmeding.docker
